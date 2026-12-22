@@ -24,6 +24,11 @@ app.use((req, res, next) => {
   next();
 });
 app.use(express.json({ limit: "16kb" }));
+/* a página antiga (R$ 697) leva à nova, mantendo UTMs; 302 para poder voltar atrás */
+app.get(["/", "/index.html"], (req, res) => {
+  const i = req.originalUrl.indexOf("?");
+  res.set("Cache-Control", "no-cache").redirect(302, "/pos-edital" + (i >= 0 ? req.originalUrl.slice(i) : ""));
+});
 app.use(express.static(path.join(__dirname, "public"), { maxAge: "1h" }));
 
 /* ------------------------------------------------------------------ *

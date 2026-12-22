@@ -2,7 +2,7 @@
 
 Landing page de captura com o preço de Black Friday (R$ 997 → R$ 697), caminho direto para o checkout e painel de cadastros.
 
-- `/`            página pública (a ficha de inscrição)
+- `/`            redireciona para `/pos-edital` (a página antiga segue em `public/index.html`, sem uso)
 - `/pos-edital`  página da oferta pós-edital (`views/pos-edital.html`): R$ 997 até 08/01/2027 e R$ 1.297 a partir de 09/01, com troca automática. Preços e ofertas da Hotmart ficam em `OFERTAS`, no `server.js`
 - `/api/lead`    recebe o cadastro (POST JSON)
 - `/admin`       painel de leads, protegido por senha
