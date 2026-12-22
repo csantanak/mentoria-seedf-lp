@@ -27,6 +27,33 @@ app.use(express.json({ limit: "16kb" }));
 app.use(express.static(path.join(__dirname, "public"), { maxAge: "1h" }));
 
 /* ------------------------------------------------------------------ *
+ * Página pós-edital: preço, parcela e checkout trocam sozinhos        *
+ * ------------------------------------------------------------------ */
+const CHECKOUT = "https://pay.hotmart.com/I107610411Q?src=pos-edital&off=";
+const OFERTAS = {
+  ate:    { valor: "997",   num: 997,  parcela: "R$ 99,50",  off: "tml022h1" },   // até 08/01/2027
+  depois: { valor: "1.297", num: 1297, parcela: "R$ 129,45", off: "5supeszt" }    // a partir de 09/01/2027
+};
+const VIRADA = Date.parse("2027-01-09T00:00:00-03:00");
+const PROVA = Date.parse("2027-05-16T00:00:00-03:00");
+const modeloPos = await fs.readFile(path.join(__dirname, "views", "pos-edital.html"), "utf8");
+
+export function paginaPos(agora = Date.now()) {
+  const fase = agora < VIRADA ? "ate" : "depois";
+  const o = OFERTAS[fase];
+  const dias = Math.ceil((PROVA - agora) / 86_400_000);
+  const campos = {
+    PRECO: `R$ ${o.valor}`, VALOR: o.valor, VALOR_NUM: o.num, PARCELA: o.parcela,
+    CHECKOUT: (CHECKOUT + o.off).replace("&", "&amp;"),
+    FALTAM: dias > 1 ? `Faltam ${dias} dias para a prova.` : ""
+  };
+  return modeloPos
+    .replace(/\{\{#(ATE|DEPOIS)\}\}([\s\S]*?)\{\{\/\1\}\}/g, (_, f, t) => (f.toLowerCase() === fase ? t : ""))
+    .replace(/\{\{([A-Z_]+)\}\}/g, (_, c) => campos[c] ?? "");
+}
+app.get("/pos-edital", (_, res) => res.set("Cache-Control", "no-cache").type("html").send(paginaPos()));
+
+/* ------------------------------------------------------------------ *
  * Armazenamento: Postgres em produção, arquivo JSON para rodar local  *
  * ------------------------------------------------------------------ */
 const FILE_DB = path.join(__dirname, "data", "leads.json");
@@ -128,7 +155,7 @@ app.post("/api/lead", async (req, res) => {
       email: texto(req.body.email, 160).toLowerCase(),
       area: texto(req.body.area, 80),
       momento: texto(req.body.momento, 120),
-      cupom: "BLACKFRIDAY",
+      cupom: req.body.campanha === "POSEDITAL" ? "POSEDITAL" : "BLACKFRIDAY",
       origem: texto(req.body.origem, 200)
     };
     const digitos = lead.whatsapp.replace(/\D/g, "");

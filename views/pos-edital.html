@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Meta Pixel — para trocar o ID, altere os dois números abaixo -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1122051733256103');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1122051733256103&ev=PageView&noscript=1"></noscript>
+<!-- /Meta Pixel -->
+
+<title>Mentoria SEEDF pós-edital com a professora Jaqueline Santos</title>
+<meta name="description" content="Mentoria ao vivo para o concurso da SEEDF: dois encontros por semana com a professora Jaqueline Santos até a semana da prova, em maio de 2027.">
+<link rel="canonical" href="https://mentoria-seedf-2026-production.up.railway.app/pos-edital">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mentoria SEEDF pós-edital">
+<meta property="og:description" content="Dois encontros ao vivo por semana com a professora Jaqueline Santos, até a semana da prova.">
+<meta property="og:url" content="https://mentoria-seedf-2026-production.up.railway.app/pos-edital">
+<meta property="og:image" content="https://mentoria-seedf-2026-production.up.railway.app/assets/arte-mentoria.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4B0B2B">
+<link rel="icon" href="/assets/logo-vancce.png">
+<link rel="preload" href="/assets/pos/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage";src:url(/assets/pos/bricolage.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Figtree";src:url(/assets/pos/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --vinho:#4B0B2B; --vinho-fundo:#36061E; --tinta:#2B0A1A; --suave:#75505F;
+  --magenta:#C2146B; --magenta-fundo:#9E0E56; --rosa:#F6B6CF; --rosa-claro:#FBDCE8; --papel:#FFF5F9;
+  --linha:#EBC3D3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:20px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.largura{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Bricolage,system-ui,sans-serif;margin:0;text-wrap:balance;font-weight:750;letter-spacing:-.015em}
+h1{font-size:clamp(2.7rem,6.6vw,5.1rem);line-height:.96;font-stretch:80%;font-weight:800}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.02;font-stretch:84%}
+h3{font-size:1.22rem;line-height:1.25;letter-spacing:-.01em}
+p{margin:0} a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--magenta);outline-offset:3px;border-radius:4px}
+.escuro :focus-visible{outline-color:#fff}
+.faixa{padding-block:clamp(64px,9vw,116px)}
+.intro{max-width:60ch;font-size:1.14rem;color:var(--suave);margin-top:16px}
+
+.botao{display:inline-block;border:0;cursor:pointer;text-decoration:none;text-align:center;font:700 1.08rem/1.25 Figtree,sans-serif;
+  background:var(--magenta);color:#fff;padding:17px 26px;border-radius:6px;transition:background .15s}
+.botao:hover{background:var(--magenta-fundo)}
+.escuro .botao{background:var(--rosa);color:var(--vinho-fundo)}
+.escuro .botao:hover{background:#fff}
+.botao[disabled]{opacity:.65;cursor:default}
+
+/* abertura */
+.abertura{background:var(--vinho);color:#fff;position:relative;overflow:hidden}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:20px;font-size:.98rem}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700}
+.marca img{width:32px;height:32px;border-radius:6px;object-fit:cover}
+.topo a{color:var(--rosa);font-weight:600}
+.abertura-grade{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:24px;align-items:end}
+.abertura-texto{padding-block:clamp(36px,6vw,76px) clamp(48px,7vw,92px);position:relative;z-index:1}
+.abertura-texto>p{font-size:1.2rem;line-height:1.5;color:#FBE3ED;max-width:44ch;margin-top:26px}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.acoes a:not(.botao){color:#fff;font-weight:600}
+.abertura-texto .condicao{font-size:1rem;margin-top:18px;color:var(--rosa)}
+.retrato{align-self:end;line-height:0;position:relative}
+.retrato::before{content:"";position:absolute;inset:16% -40vw 0 14%;background:var(--magenta);border-radius:50% 0 0 0/62% 0 0 0}
+.retrato img{position:relative;width:100%;max-width:470px;height:auto;margin-inline:auto;display:block}
+
+/* cartão de respostas */
+.conta{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:40px}
+.cartao{background:#fff;border:2px solid var(--vinho);border-radius:4px;padding:clamp(18px,2.6vw,30px)}
+.parte+.parte{margin-top:22px;padding-top:20px;border-top:1px solid var(--linha)}
+.parte p{display:flex;justify-content:space-between;gap:12px;font-size:.98rem;margin-bottom:11px}
+.parte b{font-weight:700}.parte span{color:var(--suave)}
+.bolhas{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(3px,.6vw,7px)}
+.bolhas i{aspect-ratio:1;border-radius:50%;border:1.5px solid #C78BA4;transition:background .12s,border-color .12s}
+.bolhas i.c{background:var(--vinho);border-color:var(--vinho)}
+.bolhas i.e{border-color:var(--magenta);background:linear-gradient(45deg,transparent 42%,var(--magenta) 42% 58%,transparent 58%),linear-gradient(-45deg,transparent 42%,var(--magenta) 42% 58%,transparent 58%)}
+.controle{display:block;margin-bottom:24px}
+.controle span{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.controle output{font:750 1.7rem/1 Bricolage,sans-serif;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--magenta);height:30px;margin:4px 0 0}
+.nota{border-top:2px solid var(--vinho);padding-top:18px}
+.nota strong{display:block;font:800 clamp(4rem,8vw,6.2rem)/.9 Bricolage,sans-serif;font-stretch:80%;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.nota strong small{font-size:.28em;letter-spacing:0;font-weight:700}.nota p{margin-top:12px}.nota .abaixo{color:var(--magenta-fundo);font-weight:700}
+.miudo{font-size:.95rem;color:var(--suave);margin-top:14px;max-width:70ch}
+
+/* semana */
+.semana-sec{background:var(--rosa-claro)}
+.semana{list-style:none;margin:42px 0 0;padding:0;display:grid;grid-template-columns:1.7fr .8fr 1.7fr .8fr .8fr .8fr 1.35fr;border:2px solid var(--vinho);background:var(--papel)}
+.semana li{padding:18px 16px 24px;min-height:232px;border-left:1px solid var(--linha)}
+.semana li:first-child{border-left:0}
+.semana .dia{font-weight:700;display:block}
+.semana li.vivo{background:var(--vinho);color:#fff;border-color:var(--vinho)}
+.semana .hora{display:block;font:800 2.7rem/1 Bricolage,sans-serif;font-stretch:80%;margin:16px 0 10px;color:var(--rosa)}
+.semana p{font-size:.98rem;line-height:1.45}
+.semana .estudo p{color:var(--suave);margin-top:16px;font-size:.93rem}
+.semana .simulado{background:var(--rosa)}.semana .simulado h3{margin:16px 0 8px}
+
+/* inclui */
+.inclui{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.inclui dl{margin:0}
+.inclui dl>div{padding-block:22px;border-top:1px solid var(--linha)}
+.inclui dl>div:first-child{border-top:0;padding-top:4px}
+.inclui dt{font:700 1.3rem/1.25 Bricolage,sans-serif;letter-spacing:-.01em}
+.inclui dd{margin:7px 0 0;color:var(--suave);max-width:60ch}
+.ausente{margin-top:26px;padding:20px 22px;background:var(--rosa-claro);border-radius:4px;max-width:44ch}
+
+/* professora e alunos */
+.gente{background:var(--vinho);color:#fff}
+.gente-topo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.curriculo{list-style:none;margin:0;padding:0}
+.curriculo li:first-child{border-top:0;padding-top:4px}
+.curriculo li{padding:13px 0;border-top:1px solid #7E3A5B;font-size:1.1rem}
+.relatos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px) minmax(0,300px);gap:28px;margin-top:64px;align-items:start}
+.relatos blockquote{margin:0}
+.relatos blockquote p{font:600 clamp(1.5rem,2.7vw,2.15rem)/1.2 Bricolage,sans-serif;letter-spacing:-.02em;font-stretch:88%}
+.relatos cite,.relatos figcaption{font-style:normal;display:block;margin-top:16px;color:var(--rosa);font-size:1rem;line-height:1.45}
+.relatos figure{margin:0}
+.video{width:100%;aspect-ratio:9/14;border:0;border-radius:4px;background:var(--magenta);color:#fff;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:14px;font:700 1.12rem/1.3 Figtree,sans-serif;padding:20px}
+.video:hover{background:var(--magenta-fundo)}
+.video svg{width:62px;height:62px}
+iframe.video{padding:0;display:block}
+.print{aspect-ratio:9/14;overflow-y:auto;border-radius:4px;background:#000}
+.print img{display:block;width:100%;height:auto}
+
+/* preço */
+.preco-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.preco{background:#fff;border:2px solid var(--vinho);border-radius:4px}
+.agora{padding:clamp(24px,3.4vw,38px)}
+.agora .ate{font-weight:700;color:var(--magenta-fundo)}
+.valor{font:800 clamp(4.2rem,9vw,6.6rem)/.92 Bricolage,sans-serif;font-stretch:78%;letter-spacing:-.045em;margin:10px 0 8px;white-space:nowrap}
+.valor small{font-size:.38em;letter-spacing:-.01em;margin-right:.12em;font-weight:700}
+.agora .botao{width:100%;margin-top:24px}
+.depois{padding:18px clamp(24px,3.4vw,38px);background:var(--rosa-claro);border-top:2px solid var(--vinho);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.depois b{font-variant-numeric:tabular-nums}
+.lista{margin:26px 0 0;padding-left:1.15em}.lista li{margin-bottom:10px}.lista li::marker{color:var(--magenta)}
+
+/* perguntas e dúvida */
+.fim{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,80px);align-items:start}
+.perguntas{border-bottom:1px solid var(--linha);margin-top:32px}
+details{border-top:1px solid var(--linha)}
+summary{cursor:pointer;padding:18px 34px 18px 0;font-weight:700;font-size:1.1rem;line-height:1.35;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:13px;font:500 1.6rem/1.2 Bricolage,sans-serif;color:var(--magenta)}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:22px;color:var(--suave);max-width:62ch}
+.duvida{background:var(--rosa-claro);padding:clamp(24px,3.2vw,36px);border-radius:4px}
+.duvida h2{font-size:clamp(1.7rem,3vw,2.2rem)}
+.duvida form{display:grid;gap:17px;margin-top:22px}
+.duvida label{font-weight:600;display:block}
+.duvida input:not([type=checkbox]),.duvida select{width:100%;margin-top:6px;font:500 1.05rem Figtree,sans-serif;color:var(--tinta);background:#fff;border:1.5px solid #B9738F;border-radius:4px;padding:13px 12px}
+.duvida [aria-invalid=true]{border-color:#B3001B;box-shadow:0 0 0 2px #B3001B33}
+.duvida .aceite{display:grid;grid-template-columns:22px 1fr;gap:10px;font-weight:400;font-size:.96rem;line-height:1.45}
+.aceite input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--magenta)}
+.erro{color:#96001A;font-weight:600}.erro:empty,[hidden]{display:none!important}
+footer{background:var(--vinho-fundo);color:var(--rosa-claro);padding-block:30px;font-size:.96rem}
+footer div{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
+.barra{display:none}
+
+@media(max-width:900px){
+  .inclui>div{display:contents}.inclui h2{order:0}.inclui dl{order:1}.ausente{order:2;margin-top:0;max-width:none}
+  .conta,.inclui,.gente-topo,.preco-grade,.fim{grid-template-columns:1fr}
+  .semana{grid-template-columns:1fr}
+  .semana li{min-height:0;border-left:0;border-top:1px solid var(--linha);padding:16px 18px}
+  .semana li:first-child{border-top:0}
+  .semana .estudo{display:grid;grid-template-columns:88px 1fr;align-items:baseline}
+  .semana .estudo p,.semana .simulado h3{margin-top:0}
+  .semana .hora{margin:6px 0}
+  .relatos{grid-template-columns:1fr 1fr}.relatos blockquote{grid-column:1/-1}
+}
+@media(max-width:700px){
+  .faixa{padding-block:60px}
+  .abertura-grade{grid-template-columns:1fr;gap:0}
+  .abertura-texto{padding-block:22px 12px}
+  .abertura-texto>p{font-size:1.12rem;margin-top:18px}
+  .acoes{margin-top:24px}.acoes .botao{width:100%}
+  .retrato img{max-width:310px}
+  .bolhas{grid-template-columns:repeat(15,1fr);gap:5px}
+  .topo a{display:none}
+  .parte p{flex-direction:column;gap:0}
+  .barra{display:block;position:fixed;inset:auto 0 0;z-index:5;background:var(--vinho-fundo);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .2s;visibility:hidden}
+  .barra.on{transform:none;visibility:visible}
+  .barra .botao{display:block;padding:14px}
+  footer{padding-bottom:96px}
+}
+@media(max-width:560px){.relatos{grid-template-columns:1fr}button.video{aspect-ratio:3/2}iframe.video{aspect-ratio:9/16}.print{aspect-ratio:4/5}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="abertura escuro">
+  <div class="largura">
+    <div class="topo">
+      <span class="marca"><img src="/assets/logo-vancce.png" alt="" width="32" height="32">Mentoria SEEDF Efetivo</span>
+      <a href="#investimento">Ver o investimento</a>
+    </div>
+    <div class="abertura-grade">
+      <div class="abertura-texto">
+        <h1>Na prova da SEEDF, cada erro tira um ponto.</h1>
+        <p>A professora Jaqueline Santos prepara você para essa prova ao vivo, duas vezes por semana, até 12 de maio. {{FALTAM}}</p>
+        <div class="acoes">
+          <a class="botao js-checkout" data-lugar="abertura" href="{{CHECKOUT}}">Entrar na mentoria por {{PRECO}}</a>
+          <a href="#duvida">Tirar uma dúvida antes</a>
+        </div>
+        <p class="condicao">{{#ATE}}Ou 12x de {{PARCELA}}. Este preço vale até 8 de janeiro.{{/ATE}}{{#DEPOIS}}Ou 12x de {{PARCELA}} no cartão.{{/DEPOIS}}</p>
+      </div>
+      <div class="retrato"><img src="/assets/pos/jaqueline.webp" width="876" height="1100" alt="Professora Jaqueline Santos sorri e aponta para a câmera"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="faixa" id="conta">
+  <div class="largura">
+    <h2>Faça a conta que a banca vai fazer</h2>
+    <p class="intro">A objetiva do Magistério tem 120 itens de certo ou errado. Cada acerto soma um ponto, cada erro tira um e o item em branco vale zero. Mexa nos acertos e nos erros para ver o que sobra.</p>
+    <div class="conta">
+      <div class="cartao" aria-hidden="true">
+        <div class="parte"><p><b>Conhecimentos básicos</b><span>30 itens, mínimo 8 pontos</span></p><div class="bolhas" data-n="30"></div></div>
+        <div class="parte"><p><b>Conhecimentos complementares</b><span>40 itens, mínimo 12 pontos</span></p><div class="bolhas" data-n="40"></div></div>
+        <div class="parte"><p><b>Conhecimentos específicos</b><span>50 itens, mínimo 16 pontos</span></p><div class="bolhas" data-n="50"></div></div>
+      </div>
+      <div>
+        <label class="controle"><span>Acertos <output id="o-certos">75</output></span><input type="range" id="certos" min="0" max="120" value="75"></label>
+        <label class="controle"><span>Erros <output id="o-erros">40</output></span><input type="range" id="erros" min="0" max="120" value="40"></label>
+        <div class="nota" role="status">
+          <strong><span id="pontos">35</span> <small>pontos</small></strong>
+          <p><span id="resumo">75 acertos, 40 erros e 5 itens em branco.</span> <span id="veredito" class="abaixo">Abaixo dos 38 pontos exigidos no total.</span></p>
+        </div>
+      </div>
+    </div>
+    <p class="miudo">O edital também exige o mínimo de cada parte. Quem fica abaixo em uma delas é eliminado, mesmo com 38 pontos no total. Fonte: Edital nº 50/2026, <a href="https://quadrix.org.br/informacoes/3081/" target="_blank" rel="noopener">página oficial do concurso</a>.</p>
+  </div>
+</section>
+
+<section class="faixa semana-sec">
+  <div class="largura">
+    <h2>Como fica a sua semana</h2>
+    <p class="intro">Você entra na turma que já está em andamento e segue com ela até a semana da prova.</p>
+    <ol class="semana">
+      <li class="vivo"><span class="dia">Segunda</span><span class="hora">20h</span><h3>Encontro de mentoria</h3><p>Seu plano de estudos conferido, suas dúvidas respondidas e a semana organizada.</p></li>
+      <li class="estudo"><span class="dia">Terça</span><p>Tarefas do seu cronograma</p></li>
+      <li class="vivo"><span class="dia">Quarta</span><span class="hora">20h</span><h3>Encontro de revisão</h3><p>Legislação educacional e conhecimentos pedagógicos, com questões de nível avançado.</p></li>
+      <li class="estudo"><span class="dia">Quinta</span><p>Tarefas do seu cronograma</p></li>
+      <li class="estudo"><span class="dia">Sexta</span><p>Tarefas do seu cronograma</p></li>
+      <li class="estudo"><span class="dia">Sábado</span><p>Tarefas do seu cronograma</p></li>
+      <li class="simulado"><span class="dia">Domingo</span><h3>Simulado</h3><p>Objetiva, redação e estudo de caso na plataforma.</p></li>
+    </ol>
+    <p class="miudo">Não pode estar ao vivo? O encontro fica disponível para assistir depois.</p>
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="largura inclui">
+    <div>
+      <h2>O que você recebe ao entrar</h2>
+      <div class="ausente"><h3>O que não está incluído</h3><p style="margin-top:8px">Aula do conteúdo específico da sua área, como Matemática ou Biologia. Esse estudo é seu e entra organizado no seu cronograma.</p></div>
+    </div>
+    <dl>
+      <div><dt>Cronograma do Edital nº 50/2026</dt><dd>Segue o conteúdo publicado e dá mais espaço ao que tem mais itens na prova.</dd></div>
+      <div><dt>Treino de redação e estudo de caso</dt><dd>As duas discursivas valem 40 pontos cada. Você escreve quantas vezes quiser e recebe na hora uma nota por critério, feita por inteligência artificial. É uma estimativa de treino, não a nota da banca.</dd></div>
+      <div><dt>Provas da SEEDF de 2003 a 2025</dt><dd>Acervo na plataforma Vancce, com trilhas e questões comentadas.</dd></div>
+      <div><dt>Aviso quando você atrasa</dt><dd>A plataforma manda e-mail e WhatsApp quando uma tarefa vence ou você passa dias sem estudar. Toda segunda chega o resumo da sua semana.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="faixa gente escuro">
+  <div class="largura">
+    <div class="gente-topo">
+      <h2>A professora Jaqueline já fez o caminho que você está fazendo</h2>
+      <ul class="curriculo">
+        <li>Professora efetiva da SEEDF</li>
+        <li>7 aprovações em concursos</li>
+        <li>10º lugar na Regional de Ceilândia</li>
+        <li>8 anos como professora temporária</li>
+      </ul>
+    </div>
+    <div class="relatos">
+      <blockquote><p>“Não me arrependo de nenhum segundo de ter feito essa mentoria. Desde o dia em que comecei estou a todo vapor, estudando todos os dias.”</p><cite>Osias, aluno da mentoria, aprovado na SEEDF Efetivo</cite></blockquote>
+      <figure><button class="video" id="video" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Assistir ao depoimento do Osias</button><figcaption>Osias, aprovado na SEEDF Efetivo</figcaption></figure>
+      <figure><div class="print" tabindex="0" role="region" aria-label="Print da mensagem da Cris, com rolagem"><img src="/assets/depoimento-cris.jpg" loading="lazy" width="860" height="1600" alt="Mensagem de WhatsApp em que a aluna Cris conta que foi aprovada no concurso da Prefeitura de Feira de Santana e agradece à professora"></div><figcaption>Cris, aprovada na Prefeitura de Feira de Santana</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="investimento">
+  <div class="largura preco-grade">
+    <div>
+      <h2>Um pagamento, até a semana da prova</h2>
+      <ul class="lista">
+        <li>Dois encontros ao vivo por semana, até 12 de maio de 2027</li>
+        <li>Cronograma do edital e simulado aos domingos</li>
+        <li>Treino ilimitado de redação e estudo de caso</li>
+        <li>Plataforma Vancce com questões comentadas e provas anteriores</li>
+        <li>7 dias para pedir o dinheiro de volta pela Hotmart</li>
+      </ul>
+    </div>
+    <div class="preco">
+      <div class="agora">
+        <p class="ate">{{#ATE}}Até 8 de janeiro{{/ATE}}{{#DEPOIS}}Investimento{{/DEPOIS}}</p>
+        <p class="valor"><small>R$</small>{{VALOR}}</p>
+        <p>À vista, ou 12x de {{PARCELA}} no cartão.</p>
+        <a class="botao js-checkout" data-lugar="preco" href="{{CHECKOUT}}">Entrar na mentoria</a>
+        <p class="miudo">Pagamento pela Hotmart. As parcelas já incluem a taxa do parcelamento.</p>
+      </div>
+      {{#ATE}}<div class="depois"><span>A partir de 9 de janeiro</span><b>R$ 1.297 ou 12x de R$ 129,45</b></div>{{/ATE}}
+    </div>
+  </div>
+</section>
+
+<section class="faixa" style="padding-top:0">
+  <div class="largura fim">
+    <div>
+      <h2>Perguntas de quem está decidindo</h2>
+      <div class="perguntas">
+        <details><summary>Ainda dá tempo de começar?</summary><p>Dá. O edital saiu em 22 de dezembro de 2026 e a prova objetiva do Magistério está prevista para 16 de maio de 2027. {{FALTAM}}</p></details>
+        <details><summary>Não sou de Pedagogia. Serve para mim?</summary><p>Serve. Os encontros trabalham temas que o edital cobra de todos os cargos do Magistério, como educação inclusiva e legislação. O específico da sua área entra no cronograma para você estudar.</p></details>
+        <details><summary>Trabalho o dia inteiro. Consigo acompanhar?</summary><p>Os encontros são à noite, às 20h, e ficam disponíveis para assistir depois. O cronograma é montado a partir das horas que você tem.</p></details>
+        <details><summary>Quem corrige a redação e o estudo de caso?</summary><p>A correção na plataforma é automática, feita por inteligência artificial, com nota por critério e orientação para reescrever. Nos encontros, a professora Jaqueline orienta e responde às dúvidas. A correção individual pela professora não está incluída.</p></details>
+        <details><summary>A mentoria vai até quando?</summary><p>O último encontro ao vivo está marcado para 12 de maio de 2027, na semana da prova objetiva.</p></details>
+        <details><summary>E se eu entrar e não gostar?</summary><p>Você tem 7 dias, contados da compra, para pedir o reembolso pela Hotmart.</p></details>
+      </div>
+      <p class="miudo">As datas do concurso são as previstas no edital e podem mudar.</p>
+    </div>
+
+    <div class="duvida" id="duvida">
+      <h2 id="duvida-titulo">Fale com a equipe antes de entrar</h2>
+      <form id="form" novalidate>
+        <label>Nome completo<input id="nome" autocomplete="name"></label>
+        <label>WhatsApp com DDD<input id="whats" type="tel" inputmode="numeric" autocomplete="tel"></label>
+        <label>Sua área no concurso<select id="area"><option value="">Escolha sua área</option><option>Pedagogia</option><option>Orientador Educacional</option><option>Artes</option><option>Biologia</option><option>Ciências Naturais</option><option>Educação Física</option><option>Filosofia</option><option>Física</option><option>Geografia</option><option>História</option><option>Informática</option><option>Língua Portuguesa</option><option>LEM / Inglês</option><option>LEM / Espanhol</option><option>LEM / Francês</option><option>LEM / Alemão</option><option>LEM / Japonês</option><option>Letras / Libras</option><option>Matemática</option><option>Música</option><option>Química</option><option>Sociologia</option><option>Administração</option><option>Arquitetura</option><option>Biomedicina</option><option>Contabilidade</option><option>Direito</option><option>Eletrônica</option><option>Enfermagem</option><option>Farmácia</option><option>Fisioterapia</option><option>Gastronomia</option><option>Nutrição</option><option>Odontologia</option><option>Psicologia</option><option>Ainda estou decidindo</option><option>Outra área</option></select></label>
+        <label class="aceite"><input id="lgpd" type="checkbox"><span>Aceito receber contato por WhatsApp sobre a mentoria. Veja a <a href="/politica-de-privacidade.html" target="_blank">Política de Privacidade</a>.</span></label>
+        <p class="erro" id="erro" role="alert"></p>
+        <button class="botao" type="submit">Continuar no WhatsApp</button>
+      </form>
+      <div id="pronto" hidden role="status">
+        <p style="margin:14px 0 20px">Seus dados foram registrados. Abra a conversa e mande sua dúvida.</p>
+        <a class="botao" id="abrir" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="largura"><span>Vancce e professora Jaqueline Santos</span><a href="/politica-de-privacidade.html">Política de Privacidade</a></div></footer>
+<div class="barra escuro" id="barra"><a class="botao js-checkout" data-lugar="barra" href="{{CHECKOUT}}">Entrar por {{PRECO}}</a></div>
+
+<script>
+(function(){
+  const VALOR = {{VALOR_NUM}}, ZAP = "5561981993941";
+  const $ = id => document.getElementById(id);
+  const META = {lead_success:"Lead", checkout_click:"InitiateCheckout"};
+  const params = new URLSearchParams(location.search), utm = {};
+  ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(k=>{const v=params.get(k);if(v)utm[k]=v.slice(0,100)});
+  try{ if(Object.keys(utm).length) localStorage.setItem("utm_seedf",JSON.stringify(utm)); else Object.assign(utm,JSON.parse(localStorage.getItem("utm_seedf")||"{}")); }catch(_){}
+  const medir = (ev,d={}) => {
+    d = {pagina:"pos-edital",...d,...utm};
+    (window.dataLayer=window.dataLayer||[]).push({event:ev,...d});
+    if(typeof fbq==="function") META[ev]?fbq("track",META[ev],d):fbq("trackCustom",ev,d);
+  };
+  document.querySelectorAll(".js-checkout").forEach(a=>a.addEventListener("click",()=>medir("checkout_click",{position:a.dataset.lugar,value:VALOR,currency:"BRL"})));
+
+  /* cartão de respostas: distribui acertos, erros e brancos nas 120 bolhas */
+  const bolhas=[];
+  document.querySelectorAll(".bolhas").forEach(b=>{for(let i=0;i<+b.dataset.n;i++){const e=document.createElement("i");b.append(e);bolhas.push(e)}});
+  const ordem=bolhas.map((_,i)=>(i*49)%120);
+  const certos=$("certos"), erros=$("erros");
+  function contar(mexeu){
+    let c=+certos.value, e=+erros.value;
+    if(c+e>120){ if(mexeu===certos){e=120-c;erros.value=e}else{c=120-e;certos.value=c} }
+    const n=c-e, b=120-c-e;
+    ordem.forEach((p,i)=>{bolhas[p].className=i<c?"c":i<c+e?"e":""});
+    $("o-certos").textContent=c; $("o-erros").textContent=e;
+    $("pontos").textContent=String(n).replace("-","−");
+    $("resumo").textContent=`${c} ${c===1?"acerto":"acertos"}, ${e} ${e===1?"erro":"erros"} e ${b} em branco.`;
+    $("veredito").textContent=n<38?"Abaixo dos 38 pontos exigidos no total.":"Atinge os 38 pontos exigidos no total.";
+    $("veredito").className=n<38?"abaixo":"";
+  }
+  certos.addEventListener("input",()=>contar(certos)); erros.addEventListener("input",()=>contar(erros)); contar();
+
+  $("video").addEventListener("click",()=>{
+    const f=document.createElement("iframe");
+    f.className="video"; f.src="https://www.youtube-nocookie.com/embed/PDiFxAVU3DE?autoplay=1&rel=0&playsinline=1";
+    f.title="Depoimento do Osias"; f.allow="autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen=true;
+    $("video").replaceWith(f);
+  });
+
+  const barra=$("barra"), topo=document.querySelector(".abertura"), preco=$("investimento"), duv=$("duvida");
+  const ver=()=>{const na=e=>{const r=e.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};barra.classList.toggle("on",!na(topo)&&!na(preco)&&!na(duv))};
+  addEventListener("scroll",ver,{passive:true}); addEventListener("resize",ver); ver();
+
+  const dig=s=>s.replace(/\D/g,"");
+  $("whats").addEventListener("input",e=>{const d=dig(e.target.value).slice(0,11),m=d.length>10?7:6;
+    e.target.value=d.length<3?d:`(${d.slice(0,2)}) ${d.slice(2,m)}${d.length>m?"-"+d.slice(m):""}`});
+  const regras=[["nome",()=>$("nome").value.trim().split(/\s+/).length>1,"Escreva seu nome e sobrenome."],
+    ["whats",()=>dig($("whats").value).length>9,"Informe o WhatsApp com DDD."],
+    ["area",()=>$("area").value,"Escolha sua área."],
+    ["lgpd",()=>$("lgpd").checked,"Marque a autorização de contato para continuar."]];
+  $("form").addEventListener("submit",async ev=>{
+    ev.preventDefault(); $("erro").textContent="";
+    regras.forEach(([id])=>$(id).removeAttribute("aria-invalid"));
+    const falta=regras.find(([,ok])=>!ok());
+    if(falta){$(falta[0]).setAttribute("aria-invalid","true");$("erro").textContent=falta[2];$(falta[0]).focus();return}
+    const nome=$("nome").value.trim(), whatsapp=$("whats").value, area=$("area").value;
+    const zap="https://wa.me/"+ZAP+"?text="+encodeURIComponent(`Olá! Tenho uma dúvida sobre a Mentoria SEEDF pós-edital.\n\nNome: ${nome}\nÁrea: ${area}\n\nMinha dúvida: `);
+    const bt=ev.target.querySelector("button"); bt.disabled=true;
+    try{
+      const r=await fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({nome,whatsapp,area,momento:"Dúvida antes de entrar",campanha:"POSEDITAL",origem:location.href})});
+      if(!r.ok) throw new Error((await r.json().catch(()=>({}))).erro||"");
+      $("form").hidden=true; $("duvida-titulo").textContent="Tudo certo, "+nome.split(" ")[0];
+      $("abrir").href=zap; $("pronto").hidden=false; medir("lead_success",{area});
+    }catch(e){
+      $("erro").textContent=(e.message&&!/fetch/i.test(e.message)?e.message:"Não conseguimos registrar seus dados.")+" ";
+      const a=document.createElement("a");a.href=zap;a.target="_blank";a.rel="noopener";a.textContent="Falar direto no WhatsApp";$("erro").append(a);
+    }
+    bt.disabled=false;
+  });
+  $("abrir").addEventListener("click",()=>medir("whatsapp_click"));
+})();
+</script>
+</body>
+</html>
