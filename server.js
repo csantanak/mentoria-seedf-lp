@@ -50,7 +50,7 @@ export function paginaPos(agora = Date.now()) {
   const campos = {
     PRECO: `R$ ${o.valor}`, VALOR: o.valor, VALOR_NUM: o.num, PARCELA: o.parcela,
     CHECKOUT: (CHECKOUT + o.off).replace("&", "&amp;"),
-    FALTAM: dias > 1 ? `Faltam ${dias} dias para a prova.` : ""
+    FALTAM: dias > 1 ? `Faltam ${dias} dias para a prova do Magistério.` : ""
   };
   return modeloPos
     .replace(/\{\{#(ATE|DEPOIS)\}\}([\s\S]*?)\{\{\/\1\}\}/g, (_, f, t) => (f.toLowerCase() === fase ? t : ""))
